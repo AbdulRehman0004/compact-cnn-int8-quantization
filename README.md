@@ -43,3 +43,7 @@ jupyter notebook compact_cnn_cifar10_int8.ipynb
 ```
 
 Run the cells in order to repeat training, export, quantization and the benchmarks. Timings depend on the CPU.
+
+## License
+
+[MIT](LICENSE)
